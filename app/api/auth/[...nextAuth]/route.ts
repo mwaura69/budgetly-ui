@@ -1,15 +1,6 @@
-// import { nextAuthOptions } from 'next-auth'
-// import CredentialsProvider from "next-auth/providers/credentials"
-// import { verifyCredentials } from "../../authentication/authApiRoutes"
-//
-//
-// export const authOptions: NextAuthOptions = {
-//     providers: [
-//         new CredentialsProvider({
-//             name: 'Credentials',
-//             credentials: {
-//
-//             }
-//         })
-//     ]
-// }
+import NextAuth from 'next-auth';
+import { authOptions } from './authOptions';
+
+const handler = NextAuth(authOptions);
+
+export { handler as GET, handler as POST };
